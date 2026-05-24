@@ -11,8 +11,10 @@
 [![License](https://img.shields.io/github/license/B-R-P/langtrans?style=flat-square&logo=open-source-initiative)](https://raw.githubusercontent.com/B-R-P/LangTrans/main/LICENSE)
 [![myPy](http://www.mypy-lang.org/static/mypy_badge.svg)](http://mypy-lang.org/)
 
-LangTrans is a syntactic preprocessor that lets you customize any programming language's syntax.<br>
-It translates your custom syntax into the original language, allowing personalized coding while adhering to language specifications.<br>
+LangTrans is a syntactic preprocessor that lets you customize any programming language's syntax.
+
+It translates your custom syntax into the original language, allowing personalized coding while adhering to language specifications.
+
 Using regular expressions, it extracts tokens from your custom language to generate the original syntax.
 
 ## Quick Start
@@ -33,7 +35,7 @@ After cloning, navigate into the LangTrans directory.
 
 ### **Download executable**
 
-Go to [Releases](https://github.com/LangTrans/LangTrans/releases) and download the [latest executable](https://github.com/LangTrans/LangTrans/releases/download/1.6/langtrans.exe) or a [installer](https://github.com/LangTrans/LangTrans/releases/download/1.6/LangTrans_Installer.exe).
+Go to [Releases](https://github.com/LangTrans/LangTrans/releases) and download the [latest executable](https://github.com/LangTrans/LangTrans/releases/download/1.6/langtrans.exe) or an [installer](https://github.com/LangTrans/LangTrans/releases/download/1.6/LangTrans_Installer.exe).
 
 ## Usage
 
@@ -43,10 +45,10 @@ You can use LangTrans from the command line using the following structure:
 py langtrans.py <SourceFileName> <OutputFileName> <SyntaxRepr> <PatternRepr>
 ```
 
-* **SourceFileName**: Name of the source code file written with your new syntax
-* **OutputFileName**: Name of the source code file you want to generate with the original syntax
-* **SyntaxRepr**: Name of the YAML file for your syntax representation (without .yaml extension)
-* **PatternRepr**: Name of the YAML file for the pattern representation of the original language (without .yaml extension)
+* **SourceFileName**: Name of the source code file written with your new syntax.
+* **OutputFileName**: Name of the source code file you want to generate with the original syntax.
+* **SyntaxRepr**: Name of the YAML file for your syntax representation (without .yaml extension).
+* **PatternRepr**: Name of the YAML file for the pattern representation of the original language (without .yaml extension).
 
 ### Flags
 
